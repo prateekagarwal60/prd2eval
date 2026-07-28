@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+prd2eval-out/
+prd2eval-demo-out/
+results.json

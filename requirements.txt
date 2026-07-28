@@ -1,0 +1,3 @@
+pyyaml>=6
+# Only for real generation/grading (not needed for the mock demo):
+# anthropic>=0.40

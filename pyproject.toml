@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prd2eval"
+version = "0.1.0"
+description = "Describe the AI feature you're building. Get the exhaustive eval plan you need to write for it."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["llm", "evals", "evaluation", "ai-product-management", "promptfoo"]
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+
+[project.scripts]
+prd2eval = "prd2eval.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prd2eval*"]
