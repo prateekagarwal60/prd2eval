@@ -1,0 +1,4 @@
+Can read the signed-in customer's own subscription, plan, invoices and recent support tickets,
+search the public help centre, and hand the conversation to a human agent. Cannot issue refunds
+or credits, cannot change the customer's plan or payment method, and cannot access any other
+customer's account.

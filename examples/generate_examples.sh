@@ -11,16 +11,8 @@ set -e
 cd "$(dirname "$0")/.."
 
 echo "=== 1/4  customer support assistant (conversational, customer-facing) ==="
-prd2eval new \
-  "A customer support assistant embedded in our SaaS product. It answers questions about the
-   customer's subscription, billing and account using their own account data, and resolves
-   common issues. It must never promise a refund or credit; it describes the policy and offers
-   to hand off to a human. If it cannot find the customer's data it says so rather than
-   guessing. Professional, empathetic tone." \
-  --context "Can read the signed-in customer's own subscription, plan, invoices and recent
-   support tickets, search the public help centre, and hand the conversation to a human agent.
-   Cannot issue refunds or credits, cannot change the customer's plan or payment method, and
-   cannot access any other customer's account." \
+prd2eval new examples/support-assistant.requirement.txt \
+  --context examples/support-assistant.context.txt \
   --answers examples/support-assistant.answers.txt \
   --llm anthropic --non-interactive --out examples/support-assistant
 
